@@ -48,3 +48,22 @@
 -- ==========================================
 -- END OF WEEK 8 ASSIGNMENT
 -- ==========================================
+
+-- ==========================================
+-- QUESTION 3: CREATING A DATA-ONLY BACKUP
+-- ==========================================
+
+-- Command to back up only the data:
+-- mysqldump -u root -p --no-create-info sales > sales_data_backup.sql
+
+-- Explanation:
+-- mysqldump exports the database contents.
+-- -u root specifies the MySQL username.
+-- -p prompts for the database password.
+-- --no-create-info excludes table creation statements.
+-- sales specifies the database.
+-- sales_data_backup.sql stores the data-only backup.
+
+-- A data-only backup is useful when we want to
+-- transfer data without backing up table structures.
+-- It can also help restore records into existing tables.
